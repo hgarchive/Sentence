@@ -6,3 +6,6 @@
 .context-section{margin:0 0 28px}.context-original{font-size:15px;color:#69725f;line-height:1.85;white-space:pre-line;margin-bottom:10px}.context-translation{white-space:pre-line}.meaning .context-note{font-size:13px;color:#69725f;margin-top:10px}.application-section{margin-top:28px}.context-section[hidden],.application-section[hidden]{display:none}
 
 .quote.passage{font-size:clamp(19px,3.5vw,25px);font-weight:500;line-height:1.85;margin:36px 0 30px}.quote.passage p{margin:0 0 16px}.quote.passage p:last-child{font-weight:700;margin-bottom:0}.original.passage-original{display:grid;gap:16px}.original.passage-original .reading{margin-top:2px}.original.passage-original .pair{white-space:pre-line;word-break:keep-all}.archive .quote.passage{font-size:clamp(19px,3.5vw,25px)}
+
+/* Archive: show actual reading, capped at two lines independently of date/source. */
+.list button{min-width:0;overflow:hidden}.list .list-preview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;line-height:1.7;max-height:3.4em;white-space:normal;overflow-wrap:anywhere;word-break:normal}
