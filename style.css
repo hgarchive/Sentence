@@ -11,3 +11,6 @@
 .list button{min-width:0;overflow:hidden}.list .list-preview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;line-height:1.7;max-height:3.4em;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 
 #list{grid-template-columns:minmax(0,1fr)}#list button{display:block;width:100%;min-width:0}#list .list-preview{display:block!important;width:100%;min-width:0;line-height:1.7!important;max-height:3.4em!important;overflow:hidden!important;white-space:normal!important;overflow-wrap:anywhere;word-break:normal}
+
+/* Readable explanation sections */
+#meaning,#application{display:grid;gap:16px;line-height:1.8}#meaning .explanation-block,#application .explanation-block{min-width:0}#meaning h3,#application h3{font-size:inherit;font-weight:700;color:#343b30;margin:0 0 6px;line-height:1.6}#meaning p,#application p{margin:0;white-space:pre-line}#meaning p+p,#application p+p{margin-top:5px}.meaning .context-note{white-space:pre-line}.meaning strong{font-weight:700}
