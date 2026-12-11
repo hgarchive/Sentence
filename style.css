@@ -14,3 +14,11 @@
 
 /* Readable explanation sections */
 #meaning,#application{display:grid;gap:16px;line-height:1.8}#meaning .explanation-block,#application .explanation-block{min-width:0}#meaning h3,#application h3{font-size:inherit;font-weight:700;color:#343b30;margin:0 0 6px;line-height:1.6}#meaning p,#application p{margin:0;white-space:pre-line}#meaning p+p,#application p+p{margin-top:5px}.meaning .context-note{white-space:pre-line}.meaning strong{font-weight:700}
+
+/* Explanation typography: compact heading-to-body spacing, clear section hierarchy. */
+.meaning h2{font-size:18px;font-weight:700;line-height:1.5;margin:0 0 12px}
+.meaning .context-note{font-size:16px;color:inherit;line-height:1.8;margin-top:0}
+.context-original:empty,.context-translation:empty,.context-note:empty{display:none}
+.context-section{margin-bottom:36px}.application-section{margin-top:36px}
+#meaning,#application{gap:20px}
+#meaning h3,#application h3{font-size:16px;font-weight:600;line-height:1.5;margin:0 0 4px}
