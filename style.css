@@ -9,3 +9,5 @@
 
 /* Archive: show actual reading, capped at two lines independently of date/source. */
 .list button{min-width:0;overflow:hidden}.list .list-preview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;line-height:1.7;max-height:3.4em;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+
+#list{grid-template-columns:minmax(0,1fr)}#list button{display:block;width:100%;min-width:0}#list .list-preview{display:block!important;width:100%;min-width:0;line-height:1.7!important;max-height:3.4em!important;overflow:hidden!important;white-space:normal!important;overflow-wrap:anywhere;word-break:normal}
